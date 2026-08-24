@@ -1,4 +1,4 @@
--- 03_seed.sql
+-- seed.sql
 -- Dados variados: cliente sem pedido, categoria/produto sem venda,
 -- pedido sem item e pedido cancelado, úteis para JOINs e agregações.
 

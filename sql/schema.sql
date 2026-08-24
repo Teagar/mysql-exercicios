@@ -1,4 +1,4 @@
--- 02_schema.sql
+-- schema.sql
 -- Cria o modelo relacional da loja online no MySQL 8+.
 
 USE loja_online;
